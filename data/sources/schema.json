@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1.0",
+  "sources": [],
+  "field_schema": [
+    "source_id",
+    "title",
+    "publisher",
+    "url",
+    "published_at",
+    "event_date",
+    "accessed_at",
+    "geography",
+    "time_period",
+    "metric_definition",
+    "methodology",
+    "license",
+    "evidence_grade",
+    "claim_ids",
+    "notes"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.1.0",
+  "organizations": [],
+  "field_schema": [
+    "org_id",
+    "official_name",
+    "country",
+    "type",
+    "official_site",
+    "public_product_focus",
+    "public_evidence_urls",
+    "last_verified",
+    "partnership_hypothesis",
+    "limitations",
+    "confidence"
+  ]
+}

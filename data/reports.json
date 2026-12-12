@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CGC-R01",
+    "slug": "r01",
+    "title": "China Inbound Travel: Market Structure and Overseas Distribution Channels",
+    "status": "planned",
+    "published_at": null,
+    "updated_at": null,
+    "research_question": "How do overseas tour operators source Chinese destination services, and where are the distribution and contractual risks?",
+    "planned_evidence": "Chinese tourism authorities, UN Tourism publications, professional association directories, publicly available product documentation",
+    "planned_output": "Procurement pathway and partner-role matrix",
+    "source_ids": []
+  },
+  {
+    "id": "CGC-R02",
+    "slug": "r02",
+    "title": "How Universities Design Short-Term Study Programs in China",
+    "status": "planned",
+    "published_at": null,
+    "updated_at": null,
+    "research_question": "How do university program directors assess academic value, local coordination, learning outcomes and risk?",
+    "planned_evidence": "Official university program documentation, procurement requests, international education organization resources",
+    "planned_output": "University study program requirements checklist",
+    "source_ids": []
+  },
+  {
+    "id": "CGC-R03",
+    "slug": "r03",
+    "title": "Xi’an Beyond Sightseeing: Heritage, Language and Educational Travel",
+    "status": "planned",
+    "published_at": null,
+    "updated_at": null,
+    "research_question": "Which combinations of heritage, language and local learning support substantive short-term educational programs?",
+    "planned_evidence": "Official cultural heritage authorities, university program notices and public institutional materials",
+    "planned_output": "Educational travel theme matrix",
+    "source_ids": []
+  },
+  {
+    "id": "CGC-R04",
+    "slug": "r04",
+    "title": "UK–China Educational Travel: Partner Types and Collaboration Models",
+    "status": "planned",
+    "published_at": null,
+    "updated_at": null,
+    "research_question": "How do UK education travel providers shape programs and select operational partners?",
+    "planned_evidence": "UK association directories, verified provider program details, relevant official policy",
+    "planned_output": "Partnership model comparison",
+    "source_ids": []
+  },
+  {
+    "id": "CGC-R05",
+    "slug": "r05",
+    "title": "Evaluating a China-Based DMC: A Practical Due Diligence Framework",
+    "status": "planned",
+    "published_at": null,
+    "updated_at": null,
+    "research_question": "What evidence should an overseas purchaser request before selecting a China destination management partner?",
+    "planned_evidence": "Applicable regulator guidance, verifiable professional standards and public company evidence",
+    "planned_output": "Partner screening checklist and Scorecard tool",
+    "source_ids": []
+  },
+  {
+    "id": "CGC-R06",
+    "slug": "r06",
+    "title": "Designing Sustainable Cross-Border Institutional Partnerships",
+    "status": "planned",
+    "published_at": null,
+    "updated_at": null,
+    "research_question": "What turns a one-off exchange visit into a sustainable, governed long-term relationship?",
+    "planned_evidence": "Published university and association cooperation frameworks, documented institutional case studies",
+    "planned_output": "Partnership governance framework and Readiness Canvas",
+    "source_ids": []
+  }
+]
